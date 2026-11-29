@@ -1,15 +1,7 @@
-
 {
-  "name": "LaTeX Development Environment",
+  "name": "LaTeX Environment",
   "build": {
     "dockerfile": "Dockerfile"
   },
-  "customizations": {
-    "vscode": {
-      "settings": {
-        "files.autoSave": "afterDelay"
-      }
-    }
-  },
-  "postCreateCommand": "mkdir -p output"
+  "remoteUser": "root"
 }
