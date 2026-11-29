@@ -1,6 +1,15 @@
+
 {
-  "name": "Standalone LaTeX",
+  "name": "LaTeX Development Environment",
   "build": {
     "dockerfile": "Dockerfile"
-  }
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "files.autoSave": "afterDelay"
+      }
+    }
+  },
+  "postCreateCommand": "mkdir -p output"
 }
