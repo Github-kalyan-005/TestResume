@@ -1,0 +1,6 @@
+{
+  "name": "Standalone LaTeX",
+  "build": {
+    "dockerfile": "Dockerfile"
+  }
+}
